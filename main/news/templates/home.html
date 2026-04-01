@@ -1,0 +1,17 @@
+<h1>Categories</h1>
+<ul>
+    {% for category in categories %}
+        <li>{{ category.name }}</li>
+    {% endfor %}
+</ul>
+
+<h1>News</h1>
+<ul>
+    {% for item in news %}
+        <li>
+            <a href="{% url 'news_detail' item.id %}">
+                {{ item.title }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>
